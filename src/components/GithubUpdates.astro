@@ -1,0 +1,36 @@
+---
+const repoUpdates = [
+  { name: "glTF:KHR_audio", updates: 2 },
+  { name: "gltf-extensions", updates: 8 },
+  { name: "gltf-extensions:main", updates: 2 },
+  { name: "omi-archive", updates: 17 },
+  { name: "omi-archive:main", updates: 3 },
+  { name: "omi-godot", updates: 62 },
+  { name: "omi-godot:main", updates: 1 },
+  { name: "omigroup", updates: 5 },
+  { name: "omigroup/gltf-extensions", updates: 8 },
+  { name: "omigroup/omi-godot", updates: 2 },
+  { name: "omigroup/omigroup", updates: 49 }
+];
+---
+
+<section class="repo-updates">
+  <h2>GitHub Repository Updates</h2>
+  <p>Our GitHub repositories saw continued activity, reflecting ongoing development and collaboration on various OMI projects and extensions. Here's a summary of updates:</p>
+  
+  <div class="repo-grid">
+    {repoUpdates.map(repo => (
+      <div class="repo-card">
+        <strong>{repo.name}</strong>
+        <div class="updates">{repo.updates}</div>
+      </div>
+    ))}
+  </div>
+</section>
+
+<style>
+  .repo-updates h2 {
+    color: var(--color-primary-700);
+    margin-bottom: var(--space-4);
+  }
+</style>

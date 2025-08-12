@@ -1,0 +1,20 @@
+[
+  {
+    "title": "media",
+    "number": "1",
+    "slug": "media",
+    "content": "#### OVERVIEW\nThis is dummy content for the media section. This section demonstrates how external JSON files can be used as data sources for Astro components.\n\n#### DETAILS\nThis is placeholder content that will be replaced with actual data from your real JSON file.\n\n#### CONCLUSION\nThis demonstrates the flexible nature of using JSON files as data sources in Astro projects."
+  },
+  {
+    "title": "shameless-plug",
+    "number": "2",
+    "slug": "shameless-plug",
+    "content": "#### OVERVIEW\nThis is dummy content for the shameless-plug section.\n\n#### DETAILS\nPlaceholder content for testing the JSON file integration.\n\n#### CONCLUSION\nThis shows how multiple sections can be dynamically loaded from external JSON files."
+  },
+  {
+    "title": "test-section",
+    "number": "3",
+    "slug": "test-section",
+    "content": "#### OVERVIEW\nThis is a test section to demonstrate that any number of sections can be added to the JSON file.\n\n#### DETAILS\nThe Astro template will automatically handle any number of sections without code changes.\n\n#### CONCLUSION\nThis proves the flexibility of the JSON-based approach."
+  }
+]

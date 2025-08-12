@@ -1,0 +1,33 @@
+<svg width="600" height="600" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g opacity="0.4">
+    <circle cx="100" cy="100" r="6" fill="white"/>
+    <circle cx="200" cy="100" r="6" fill="white"/>
+    <circle cx="300" cy="100" r="6" fill="white"/>
+    <circle cx="400" cy="100" r="6" fill="white"/>
+    <circle cx="500" cy="100" r="6" fill="white"/>
+    
+    <circle cx="100" cy="200" r="6" fill="white"/>
+    <circle cx="200" cy="200" r="6" fill="white"/>
+    <circle cx="300" cy="200" r="6" fill="white"/>
+    <circle cx="400" cy="200" r="6" fill="white"/>
+    <circle cx="500" cy="200" r="6" fill="white"/>
+    
+    <circle cx="100" cy="300" r="6" fill="white"/>
+    <circle cx="200" cy="300" r="6" fill="white"/>
+    <circle cx="300" cy="300" r="6" fill="white"/>
+    <circle cx="400" cy="300" r="6" fill="white"/>
+    <circle cx="500" cy="300" r="6" fill="white"/>
+    
+    <circle cx="100" cy="400" r="6" fill="white"/>
+    <circle cx="200" cy="400" r="6" fill="white"/>
+    <circle cx="300" cy="400" r="6" fill="white"/>
+    <circle cx="400" cy="400" r="6" fill="white"/>
+    <circle cx="500" cy="400" r="6" fill="white"/>
+    
+    <circle cx="100" cy="500" r="6" fill="white"/>
+    <circle cx="200" cy="500" r="6" fill="white"/>
+    <circle cx="300" cy="500" r="6" fill="white"/>
+    <circle cx="400" cy="500" r="6" fill="white"/>
+    <circle cx="500" cy="500" r="6" fill="white"/>
+  </g>
+</svg>

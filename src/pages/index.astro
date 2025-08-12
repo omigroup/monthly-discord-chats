@@ -1,0 +1,88 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Introduction from '../components/Introduction.astro';
+import Highlights from '../components/Highlights.astro';
+import NewMembers from '../components/NewMembers.astro';
+import GithubUpdates from '../components/GithubUpdates.astro';
+import SectionCard from '../components/SectionCard.astro';
+import DetailSection from '../components/DetailSection.astro';
+import BackToTop from '../components/BackToTop.astro';
+import { processMarkdown, extractExcerpt } from '../utils/markdown.js';
+import sectionsData from '../data/sections.json';
+
+const sections = sectionsData;
+
+
+---
+
+<Layout title="OMI Newsletter - April 2025">
+  <div id="top"></div>
+  <Header />
+  
+  <main class="container">
+    <h1>Welcome to the April 2025 Chronicle of the OMI: Open Metaverse Interoperability Group!</h1>
+    
+    <Introduction />
+    
+    <Highlights />
+    
+    <div class="section">
+      <h2>Channel Summaries</h2>
+      <p>Explore the discussions and advancements from our 14 active channels this month:</p>
+      
+      <div class="card-grid">
+        {sections.map((section) => (
+          <SectionCard 
+            title={section.title} 
+            number={section.number} 
+            slug={section.slug} 
+            excerpt={extractExcerpt(section.content)} 
+          />
+        ))}
+      </div>
+    </div>
+    
+    <NewMembers />
+    
+    <GithubUpdates />
+    
+    {sections.map((section) => (
+      <DetailSection 
+        title={section.title} 
+        number={section.number} 
+        slug={section.slug} 
+        content={processMarkdown(section.content)} 
+      />
+    ))}
+    
+    <footer>
+      <p>© 2025 OMI: Open Metaverse Interoperability Group. All rights reserved.</p>
+    </footer>
+  </main>
+  
+  <BackToTop />
+
+  <script>
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        
+        const targetId = this.getAttribute('href')?.substring(1);
+        if (!targetId) return;
+        
+        const targetElement = document.getElementById(targetId);
+        if (!targetElement) return;
+        
+        window.scrollTo({
+          top: targetElement.offsetTop - 40,
+          behavior: 'smooth'
+        });
+        
+        // Update URL hash without scrolling
+        history.pushState(null, '', `#${targetId}`);
+      });
+    });
+  </script>
+</Layout>

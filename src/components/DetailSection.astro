@@ -1,0 +1,47 @@
+---
+interface Props {
+  title: string;
+  number: string;
+  slug: string;
+  content: string;
+}
+
+const { title, number, slug, content } = Astro.props;
+---
+
+<section id={slug} class="detail-section content-section">
+  <h2>#{number}. {title}</h2>
+  <div set:html={content}></div>
+  <div class="back-link">
+    <a href="#top">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="12" y1="19" x2="12" y2="5"></line>
+        <polyline points="5 12 12 5 19 12"></polyline>
+      </svg>
+      Back to top
+    </a>
+  </div>
+</section>
+
+<style>
+  .back-link {
+    margin-top: var(--space-8);
+    text-align: right;
+  }
+  
+  .back-link a {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: 0.9rem;
+    padding: var(--space-2) var(--space-4);
+    border-radius: 6px;
+    background: var(--color-neutral-100);
+    transition: background 0.2s;
+  }
+  
+  .back-link a:hover {
+    background: var(--color-neutral-200);
+    text-decoration: none;
+  }
+</style>

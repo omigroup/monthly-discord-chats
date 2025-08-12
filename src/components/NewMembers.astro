@@ -1,0 +1,50 @@
+---
+const newMembers = [
+  "Heidi.Delacroix (heidi412)",
+  "DougReeder (dougreeder)",
+  "kigami (kigami5435)",
+  "vesko_t (vesko_t)",
+  "MaGCoL (magcol)",
+  "Ina (inanutshel1)",
+  "Aries (ariesclark)",
+  "Akimbo (akimbo_polygone)",
+  "Ghost_Hero8696 (ghost_hero8696_48308)",
+  "ToxSam (toxsam)",
+  "rozgo (.rozgo)"
+];
+---
+
+<section class="members-section">
+  <h2 class="members-title">New Community Members - Welcome!</h2>
+  <p>We were thrilled to welcome several new members to the OMI community in April. A warm welcome to:</p>
+  
+  <table>
+    <thead>
+      <tr>
+        <th>New Members Joined in April 2025</th>
+      </tr>
+    </thead>
+    <tbody>
+      {newMembers.map(member => (
+        <tr>
+          <td>{member}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</section>
+
+<style>
+  .members-section {
+    margin-top: var(--space-12);
+  }
+  
+  .members-section p {
+    margin-bottom: var(--space-6);
+  }
+  
+  .members-title {
+    color: var(--color-primary-700);
+    border-bottom: none !important;
+  }
+</style>
